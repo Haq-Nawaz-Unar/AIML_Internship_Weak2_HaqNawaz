@@ -1,0 +1,1 @@
+Copy student_clean.csv from Week 1 here. If unavailable, copy original student-mat.csv here.
